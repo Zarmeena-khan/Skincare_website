@@ -1,0 +1,75 @@
+/* Design System Variables */
+:root {
+  /* Color Palette */
+  --color-soft-pink: #F9D0D0;
+  --color-soft-pink-dark: #F5A8A8;
+  --color-white: #FFFFFF;
+  --color-blush-bg: #FDE8E8;
+  --color-dusty-rose: #D4748B;
+  --color-text-dark: #3A2E2E;
+  --color-text-gray: #6B5B5B;
+  --color-success: #4CAF50;
+
+  /* Typography */
+  --font-logo: 'Dancing Script', cursive;
+  --font-body: 'Inter', sans-serif;
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing System (8px base) */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows (pink-tinted) */
+  --shadow-soft: 0 4px 20px rgba(249, 208, 208, 0.15);
+  --shadow-medium: 0 8px 30px rgba(212, 116, 139, 0.12);
+  --shadow-hover: 0 12px 40px rgba(212, 116, 139, 0.18);
+
+  /* Transitions */
+  --transition-fast: 200ms ease-in-out;
+  --transition-medium: 350ms ease-in-out;
+  --transition-slow: 500ms ease-in-out;
+
+  /* Layout */
+  --container-max-width: 1200px;
+  --container-padding: 1.5rem;
+  --header-height: 80px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-blush-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-dusty-rose);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-soft-pink-dark);
+}
+
+/* Focus Styles for Accessibility */
+*:focus-visible {
+  outline: 2px solid var(--color-dusty-rose);
+  outline-offset: 4px;
+}

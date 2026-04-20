@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shopping Cart - Nova Beauty">
+  <title>Shopping Cart - Nova Beauty</title>
+
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    .cart-page {
+      min-height: calc(100vh - var(--header-height) - 200px);
+      padding: var(--space-3xl) 0;
+      background: var(--color-blush-bg);
+    }
+
+    .cart-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 var(--container-padding);
+    }
+
+    .cart-header {
+      text-align: center;
+      margin-bottom: var(--space-2xl);
+    }
+
+    .cart-header h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--color-text-dark);
+      margin-bottom: var(--space-sm);
+    }
+
+    .cart-empty {
+      text-align: center;
+      padding: var(--space-3xl) 0;
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .cart-empty svg {
+      width: 100px;
+      height: 100px;
+      margin: 0 auto var(--space-lg);
+      color: var(--color-soft-pink-dark);
+    }
+
+    .cart-empty h2 {
+      font-size: 1.5rem;
+      color: var(--color-text-dark);
+      margin-bottom: var(--space-md);
+    }
+
+    .cart-empty p {
+      color: var(--color-text-gray);
+      margin-bottom: var(--space-xl);
+    }
+
+    .cart-items {
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: var(--space-xl);
+      margin-bottom: var(--space-lg);
+    }
+
+    .cart-item {
+      display: grid;
+      grid-template-columns: 100px 1fr auto;
+      gap: var(--space-md);
+      padding: var(--space-md) 0;
+      border-bottom: 1px solid var(--color-blush-bg);
+      align-items: center;
+    }
+
+    .cart-item:last-child {
+      border-bottom: none;
+    }
+
+    .cart-item__image {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+    }
+
+    .cart-item__info h3 {
+      font-size: 1.1rem;
+      color: var(--color-text-dark);
+      margin-bottom: var(--space-xs);
+    }
+
+    .cart-item__info p {
+      font-size: 0.9rem;
+      color: var(--color-text-gray);
+    }
+
+    .cart-item__remove {
+      background: transparent;
+      color: var(--color-dusty-rose);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      transition: all var(--transition-fast);
+    }
+
+    .cart-item__remove:hover {
+      background: var(--color-soft-pink);
+      transform: scale(1.05);
+    }
+
+    .cart-summary {
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: var(--space-xl);
+    }
+
+    .cart-summary h2 {
+      font-size: 1.5rem;
+      color: var(--color-text-dark);
+      margin-bottom: var(--space-lg);
+    }
+
+    .cart-summary__row {
+      display: flex;
+      justify-content: space-between;
+      padding: var(--space-sm) 0;
+      font-size: 1rem;
+    }
+
+    .cart-summary__total {
+      border-top: 2px solid var(--color-blush-bg);
+      margin-top: var(--space-md);
+      padding-top: var(--space-md);
+      font-size: 1.25rem;
+      font-weight: var(--font-weight-bold);
+      color: var(--color-text-dark);
+    }
+
+    .cart-actions {
+      display: flex;
+      gap: var(--space-md);
+      margin-top: var(--space-lg);
+    }
+
+    .cart-actions .btn {
+      flex: 1;
+    }
+
+    @media (max-width: 640px) {
+      .cart-item {
+        grid-template-columns: 80px 1fr;
+        gap: var(--space-sm);
+      }
+
+      .cart-item__remove {
+        grid-column: 2;
+        justify-self: end;
+      }
+
+      .cart-actions {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="logo">Nova Beauty</a>
+
+      <div class="nav-actions">
+        <button class="cart-btn" aria-label="Shopping cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <section class="cart-page">
+      <div class="cart-container">
+        <div class="cart-header">
+          <h1>Shopping Cart</h1>
+        </div>
+
+        <!-- Empty Cart State -->
+        <div class="cart-empty" id="emptyCart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <h2>Your cart is empty</h2>
+          <p>Add some beautiful products to get started!</p>
+          <a href="index.html#bestsellers" class="btn btn-primary">Continue Shopping</a>
+        </div>
+
+        <!-- Cart Items -->
+        <div class="cart-items" id="cartItems" style="display: none;">
+          <!-- Items will be dynamically added here -->
+        </div>
+
+        <!-- Cart Summary -->
+        <div class="cart-summary" id="cartSummary" style="display: none;">
+          <h2>Order Summary</h2>
+          <div class="cart-summary__row">
+            <span>Subtotal:</span>
+            <span id="subtotal">$0.00</span>
+          </div>
+          <div class="cart-summary__row">
+            <span>Shipping:</span>
+            <span id="shipping">Free</span>
+          </div>
+          <div class="cart-summary__row cart-summary__total">
+            <span>Total:</span>
+            <span id="total">$0.00</span>
+          </div>
+          <div class="cart-actions">
+            <a href="index.html" class="btn btn-secondary">Continue Shopping</a>
+            <button class="btn btn-primary" onclick="alert('Checkout functionality coming soon!')">Proceed to Checkout</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <div class="footer__logo">Nova Beauty</div>
+          <div class="footer__info">
+            <p>📍 123 Beauty Lane, Los Angeles, CA 90028</p>
+            <p>📞 (555) 123-4567</p>
+            <p>✉️ hello@novabeauty.com</p>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <div>
+            <h3 class="footer__section-title">Quick Links</h3>
+            <ul class="footer__list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#bestsellers">Shop</a></li>
+              <li><a href="cart.html">Cart</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 Nova Beauty. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>

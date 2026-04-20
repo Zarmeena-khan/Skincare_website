@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nova Beauty - Premium skincare products for radiant, healthy skin. Shop our collection of serums, moisturizers, and beauty essentials.">
+  <meta name="keywords" content="skincare, beauty, cosmetics, serum, moisturizer, natural beauty">
+  <title>Nova Beauty - Beauty that Begins with You</title>
+
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Skip to Content Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <h1 class="logo">Nova Beauty</h1>
+
+      <div class="nav-actions">
+        <!-- Shopping Cart -->
+        <button class="cart-btn" aria-label="Shopping cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+
+        <!-- Hamburger Menu -->
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" role="menu">
+      <ul class="mobile-menu__list">
+        <li><a href="#hero" class="mobile-menu__link" role="menuitem">Home</a></li>
+        <li><a href="#bestsellers" class="mobile-menu__link" role="menuitem">Bestsellers</a></li>
+        <li><a href="#sale" class="mobile-menu__link" role="menuitem">Sale</a></li>
+        <li><a href="#testimonials" class="mobile-menu__link" role="menuitem">Reviews</a></li>
+        <li><a href="#footer" class="mobile-menu__link" role="menuitem">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero__content">
+          <div class="hero__text fade-in">
+            <h2 id="hero-heading" class="hero__title">Beauty that Begins with You</h2>
+            <p class="hero__subtitle">
+              Discover our curated collection of premium skincare products designed to enhance your natural radiance.
+              From nourishing serums to luxurious moisturizers, every product is crafted with care for your skin's unique needs.
+            </p>
+            <a href="#bestsellers" class="btn btn-primary">Shop the Collection</a>
+          </div>
+
+          <div class="hero__images">
+            <img
+              src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=500&fit=crop&q=80"
+              alt="Luxury serum bottle with dropper"
+              class="hero__image fade-in stagger-1"
+              loading="eager"
+              crossorigin="anonymous"
+            >
+            <img
+              src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400&h=500&fit=crop&q=80"
+              alt="Premium moisturizer jar"
+              class="hero__image fade-in stagger-2"
+              loading="eager"
+              crossorigin="anonymous"
+            >
+            <img
+              src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=500&fit=crop&q=80"
+              alt="Gentle foam cleanser tube"
+              class="hero__image fade-in stagger-3"
+              loading="eager"
+              crossorigin="anonymous"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestsellers Section -->
+    <section id="bestsellers" class="bestsellers" aria-labelledby="bestsellers-heading">
+      <div class="container">
+        <div class="bestsellers__header fade-in">
+          <h2 id="bestsellers-heading" class="bestsellers__title">Our Bestsellers</h2>
+          <p class="bestsellers__subtitle">Discover the products our customers love most</p>
+        </div>
+
+        <div class="bestsellers__grid">
+          <!-- Product Card 1 -->
+          <article class="product-card fade-in stagger-1">
+            <img
+              src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=350&h=450&fit=crop&q=80"
+              alt="Vitamin C Serum bottle"
+              class="product-card__image"
+              loading="lazy"
+              crossorigin="anonymous"
+            >
+            <div class="product-card__content">
+              <h3 class="product-card__title">Vitamin C Serum</h3>
+              <p class="product-card__description">
+                Brighten and even your skin tone with our powerful vitamin C formula.
+              </p>
+              <button class="btn btn-primary add-to-cart" data-product="Vitamin C Serum">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product Card 2 -->
+          <article class="product-card fade-in stagger-2">
+            <img
+              src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=350&h=450&fit=crop&q=80"
+              alt="Hydrating Cream jar"
+              class="product-card__image"
+              loading="lazy"
+              crossorigin="anonymous"
+            >
+            <div class="product-card__content">
+              <h3 class="product-card__title">Hydrating Cream</h3>
+              <p class="product-card__description">
+                Deep moisture that lasts all day. Nourishes dry skin and restores glow.
+              </p>
+              <button class="btn btn-primary add-to-cart" data-product="Hydrating Cream">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product Card 3 -->
+          <article class="product-card fade-in stagger-3">
+            <img
+              src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=350&h=450&fit=crop&q=80"
+              alt="Rose Water Toner bottle"
+              class="product-card__image"
+              loading="lazy"
+              crossorigin="anonymous"
+            >
+            <div class="product-card__content">
+              <h3 class="product-card__title">Rose Water Toner</h3>
+              <p class="product-card__description">
+                Refresh and balance your skin with pure rose water essence.
+              </p>
+              <button class="btn btn-primary add-to-cart" data-product="Rose Water Toner">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product Card 4 -->
+          <article class="product-card fade-in stagger-4">
+            <img
+              src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=350&h=450&fit=crop&q=80"
+              alt="Night Repair Oil bottle"
+              class="product-card__image"
+              loading="lazy"
+              crossorigin="anonymous"
+            >
+            <div class="product-card__content">
+              <h3 class="product-card__title">Night Repair Oil</h3>
+              <p class="product-card__description">
+                Wake up to softer, smoother skin. Repairs and rejuvenates overnight.
+              </p>
+              <button class="btn btn-primary add-to-cart" data-product="Night Repair Oil">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product Card 5 -->
+          <article class="product-card fade-in stagger-1">
+            <img
+              src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=350&h=450&fit=crop&q=80"
+              alt="Gentle Cleanser"
+              class="product-card__image"
+              loading="lazy"
+              crossorigin="anonymous"
+            >
+            <div class="product-card__content">
+              <h3 class="product-card__title">Gentle Cleanser</h3>
+              <p class="product-card__description">
+                Soft foam cleanser that removes impurities without stripping moisture.
+              </p>
+              <button class="btn btn-primary add-to-cart" data-product="Gentle Cleanser">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product Card 6 -->
+          <article class="product-card fade-in stagger-2">
+            <img
+              src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=350&h=450&fit=crop&q=80"
+              alt="Eye Cream"
+              class="product-card__image"
+              loading="lazy"
+              crossorigin="anonymous"
+            >
+            <div class="product-card__content">
+              <h3 class="product-card__title">Eye Cream</h3>
+              <p class="product-card__description">
+                Reduce dark circles and puffiness with our nourishing eye treatment.
+              </p>
+              <button class="btn btn-primary add-to-cart" data-product="Eye Cream">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product Card 7 -->
+          <article class="product-card fade-in stagger-3">
+            <img
+              src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=350&h=450&fit=crop&q=80"
+              alt="Face Mask"
+              class="product-card__image"
+              loading="lazy"
+              crossorigin="anonymous"
+            >
+            <div class="product-card__content">
+              <h3 class="product-card__title">Hydrating Face Mask</h3>
+              <p class="product-card__description">
+                Weekly treatment for deep hydration and instant radiance boost.
+              </p>
+              <button class="btn btn-primary add-to-cart" data-product="Face Mask">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product Card 8 -->
+          <article class="product-card fade-in stagger-4">
+            <img
+              src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=350&h=450&fit=crop&q=80"
+              alt="Sunscreen SPF 50"
+              class="product-card__image"
+              loading="lazy"
+              crossorigin="anonymous"
+            >
+            <div class="product-card__content">
+              <h3 class="product-card__title">Sunscreen SPF 50</h3>
+              <p class="product-card__description">
+                Lightweight protection against harmful UV rays. Non-greasy formula.
+              </p>
+              <button class="btn btn-primary add-to-cart" data-product="Sunscreen">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sale Banner Section -->
+    <section id="sale" class="sale-banner" aria-labelledby="sale-heading">
+      <div class="container">
+        <div class="sale-banner__content">
+          <div class="sale-banner__text fade-in">
+            <h2 id="sale-heading" class="sale-banner__title">Spring Beauty Sale – Up to 40% OFF</h2>
+            <ul class="sale-banner__list">
+              <li>Free shipping on orders over $50</li>
+              <li>Exclusive bundle deals available</li>
+              <li>New arrivals added daily</li>
+              <li>Limited time offer - don't miss out!</li>
+            </ul>
+            <a href="#bestsellers" class="btn btn-dark">Shop Now</a>
+          </div>
+
+          <div class="fade-in stagger-2">
+            <img
+              src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&h=700&fit=crop&q=80"
+              alt="Fresh grapefruit and beauty products"
+              class="sale-banner__image"
+              loading="lazy"
+              crossorigin="anonymous"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial + CTA Section -->
+    <section id="testimonials" class="testimonial-cta">
+      <div class="container">
+        <div class="testimonial-cta__content">
+          <!-- Testimonial -->
+          <div class="testimonial fade-in">
+            <h2 class="testimonial__title">Loved by Thousands</h2>
+            <p class="testimonial__quote">
+              "Nova Beauty has completely transformed my skincare routine. My skin has never looked better!
+              The products are gentle yet effective, and I love that they use natural ingredients."
+            </p>
+            <p class="testimonial__author">— Sarah M., Verified Customer</p>
+            <div class="testimonial__rating star-rating">
+              <span>★</span>
+              <span>★</span>
+              <span>★</span>
+              <span>★</span>
+              <span>★</span>
+            </div>
+            <div class="social-icons">
+              <a href="#" class="social-icon" aria-label="Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Twitter">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Pinterest">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- CTA Box -->
+          <div class="cta-box fade-in stagger-2">
+            <img
+              src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=300&fit=crop&q=80"
+              alt="Beautiful lotus flower"
+              class="cta-box__image"
+              loading="lazy"
+              crossorigin="anonymous"
+            >
+            <h2 class="cta-box__title">Ready to glow like never before?</h2>
+            <p class="cta-box__text">
+              Join thousands of happy customers who have discovered the secret to radiant, healthy skin.
+              Start your beauty journey with Nova Beauty today.
+            </p>
+            <a href="#bestsellers" class="btn btn-primary">Start Shopping</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <!-- Brand & Contact Info -->
+        <div class="footer__brand">
+          <div class="footer__logo">Nova Beauty</div>
+          <div class="footer__info">
+            <p>📍 123 Beauty Lane, Los Angeles, CA 90028</p>
+            <p>📞 (555) 123-4567</p>
+            <p>✉️ hello@novabeauty.com</p>
+          </div>
+        </div>
+
+        <!-- Links & Social -->
+        <div class="footer__links">
+          <div>
+            <h3 class="footer__section-title">Quick Links</h3>
+            <ul class="footer__list">
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#bestsellers">Shop</a></li>
+              <li><a href="#sale">Sale</a></li>
+              <li><a href="#testimonials">Reviews</a></li>
+              <li><a href="#">About Us</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__section-title">Follow Us</h3>
+            <div class="social-icons">
+              <a href="#" class="social-icon" aria-label="Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Twitter">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Pinterest">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 Nova Beauty. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" aria-label="Scroll to top">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- JavaScript Files -->
+  <script src="js/navigation.js"></script>
+  <script src="js/smooth-scroll.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
